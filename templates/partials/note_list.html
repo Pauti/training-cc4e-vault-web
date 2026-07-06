@@ -1,0 +1,16 @@
+{% if notes %}
+<ul class="notes">
+  {% for note in notes %}
+  <li class="note">
+    <h3>{{ note.title }}</h3>
+    <ul class="tags">
+      {% for tag in note.tags %}<li class="tag">{{ tag }}</li>{% endfor %}
+    </ul>
+    <p class="body">{{ note.body }}</p>
+    <span class="slug">{{ note.slug }}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">No notes yet.</p>
+{% endif %}

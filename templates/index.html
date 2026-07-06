@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Vault — Notes{% endblock %}
+{% block content %}
+<section class="new-note">
+  <h2>New note</h2>
+  <!--
+    Module 10 lab: this form has no submit handler yet. You wire it to
+    POST /notes (HTMX) so a new note swaps into the list. Deliberately unwired.
+  -->
+  <form>
+    <label>Title <input name="title" type="text" /></label>
+    <label>Tags <input name="tags" type="text" placeholder="comma,separated" /></label>
+    <label>Body <textarea name="body" rows="4"></textarea></label>
+    <button type="submit" disabled>Add note (lab: wire me up)</button>
+  </form>
+</section>
+<section class="note-list">
+  {% include "partials/note_list.html" %}
+</section>
+{% endblock %}

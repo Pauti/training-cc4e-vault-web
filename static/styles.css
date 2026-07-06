@@ -1,0 +1,133 @@
+/* Minimal styling for the Vault web client. */
+:root {
+    --ink: #062e3a;
+    --accent: #f39325;
+    --paper: #ffffff;
+    --rule: rgba(6, 46, 58, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.5;
+}
+
+header {
+    border-bottom: 4px solid var(--accent);
+    padding: 1rem 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+main {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+}
+
+.new-note,
+.note-list {
+    padding: 1rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    font-size: 0.875rem;
+    color: var(--ink);
+}
+
+input,
+textarea {
+    padding: 0.5rem;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.notes {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.note {
+    padding: 1rem;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+}
+
+.note h3 {
+    margin: 0 0 0.5rem 0;
+}
+
+.tags {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+    margin: 0 0 0.5rem 0;
+}
+
+.tag {
+    background: var(--rule);
+    padding: 0.125rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.75rem;
+}
+
+.body {
+    background: rgba(6, 46, 58, 0.04);
+    padding: 0.5rem;
+    border-radius: 3px;
+    white-space: pre-wrap;
+    font-family: ui-monospace, monospace;
+    font-size: 0.875rem;
+    margin: 0.5rem 0;
+}
+
+.slug {
+    color: rgba(6, 46, 58, 0.5);
+    font-family: ui-monospace, monospace;
+}
+
+.empty {
+    color: rgba(6, 46, 58, 0.5);
+    font-style: italic;
+}
